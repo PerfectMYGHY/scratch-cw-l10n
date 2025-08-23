@@ -10,3 +10,8 @@ npm-*
 
 # generated build files
 /dist
+
+# IDE
+/.idea
+/.vs
+/.vscode
