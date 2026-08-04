@@ -15,3 +15,6 @@ npm-*
 /.idea
 /.vs
 /.vscode
+
+# help-sync change-detection baseline (restored from and saved to CI cache, not committed)
+/scripts/help-sync-baseline.json
