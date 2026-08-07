@@ -215,6 +215,7 @@
     "SENSING_DAYSSINCE2000": "2000年迄今日數",
     "SENSING_USERNAME": "用戶名稱",
     "SENSING_USERID": "用戶 ID",
+    "SENSING_ONLINE": "是否聯機?",
     "SOUND_PLAY": "播放音效 %1",
     "SOUND_PLAYUNTILDONE": "播放音效 %1 直到結束",
     "SOUND_STOPALLSOUNDS": "停播所有音效",

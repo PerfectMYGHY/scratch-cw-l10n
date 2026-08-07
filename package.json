@@ -10,7 +10,7 @@
   },
   "scripts": {
     "build": "npm run clean && npm run build:data && webpack --progress --colors --bail",
-    "build:data": "./scripts/build-data.mts",
+    "build:data": "npx tsx ./scripts/build-data.mts",
     "clean": "rimraf ./dist ./locales && mkdirp dist locales",
     "format": "prettier --write . && eslint --fix",
     "lint": "npm run lint:js && npm run lint:json",
